@@ -1,6 +1,6 @@
 <?php
 
-// use [iiq_related_by_primary count="3" thumbs="1" title="Related Posts"] shortcode to add 'related posts' to single post pages
+// use [iiq_related_by_primary count="3" thumbs="1" title="Related Posts"] shortcode to add 'related posts' to single post pages. Adjust the 'count' value to display more or less posts in the sidebar
 
 // the primary category ID (try yoast first; fallback to first assigned category)
 function iiq_primary_cat_id( $post_id = 0 ){
